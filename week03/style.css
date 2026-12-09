@@ -8,11 +8,6 @@
   text-align: center;
 }
 
-.menu a:hover,
-.menu a:focus {
-  color: orange;
-}
-
 body {
   font-size: 1rem;
 }
@@ -30,6 +25,11 @@ body {
   text-decoration: none;
 }
 
+.menu a:hover,
+.menu a:focus {
+  color: orange;
+}
+
 .skill-cards {
   display: flex;
   gap: 16px;
@@ -39,7 +39,7 @@ body {
 
 .skill-card {
   flex: 1;
-  border: 1px solid #ccc;
+  border: 1px solid #b1b1b1;
   padding: 20px;
   text-align: center;
 }
